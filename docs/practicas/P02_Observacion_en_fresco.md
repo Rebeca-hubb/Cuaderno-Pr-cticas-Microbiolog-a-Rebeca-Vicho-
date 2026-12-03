@@ -169,18 +169,14 @@ No espero encontrar ningún microorganismo vivo, ya que se trata de un agua trat
 
 | Hallazgo | Preparación utilizada | Morfología, tamaño relativo y disposición | ¿Se observó movimiento? | Interpretación inicial |
 |---|---|---|---|---|
-| [Hallazgo 1] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 2] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 3] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 4] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 5] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 6] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
+| Artefactos | Sin concentración | - | No | No se encontraron microorganismos, pero sí se observó artefactos distintos. |
+| Artefactos | Concentrada | - | No | No se encontraron microorganismos, pero sí se observó artefactos distintos. |
 
 ### 9.3 Resultado principal
 
 Resume los hallazgos más relevantes y especifica qué resultado procede de observación real, preparación segura, imagen docente o vídeo.
 
-[Escribe aquí el resultado principal.]
+No hubo observación de hallazgos relevantes. La posible causa por la que no se observan hallazgos relevantes es el origen de la muestra.
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -236,7 +232,7 @@ Añade las imágenes propias después de realizar la práctica y en el orden cro
 
 Interpreta los hallazgos usando las características observadas, los controles de calidad y las evidencias visuales. Distingue con claridad entre una identificación orientativa, una hipótesis y una conclusión que no puede sostenerse con la información disponible. Explica también si el movimiento observado podría deberse a corrientes, vibración o movimiento browniano.
 
-Los hallazgos encontrados...............................................................................................................
+Los hallazgos encontrados no se identifican como microorganismos, solo ha sido posible la observación de artefactos debido al origen de la muestra (agua de fuente urbana, es decir, agua tratada).
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -282,7 +278,7 @@ Mejoraría la procedencia de la muestra si esta depende de mí.
 | Interpretación | https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P02_Observacion_en_fresco.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s |
 | Incidencias y acciones correctoras | (https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P02_Observacion_en_fresco.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos aplicada | Los portaobjetos se desecharon en el contenedor para residuos cortopunzantes, la muestra líquida sobrante se eliminó por el desagüe mientras corre agua del grifo y las pipetas Pasteur, recipientes donde estaban contenidas las muestras, los guantes y el papel absorbente tras desinfectar la zona de trabajo se eliminaron en el contenedor de residuos asimilables a urbanos  |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregado |
 
 ---
 
