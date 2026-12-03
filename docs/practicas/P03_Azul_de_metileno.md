@@ -235,7 +235,7 @@ Hay que prestar especial atención a la hora de preparar la tinción, ya que es 
 ![Campo microscópico teñido sin centrifugación](../assets/P03/03_campo_tenido_sin_centrifugacion.jpg)
 - **Texto alternativo:** Campo microscópico de la preparación teñida sin centrifugación.
 - **Pie de foto:** Campo observado con aumento de 40x
-- **Rasgo observado y limitación:** [Completa; evita identificar organismos sin evidencia suficiente]
+- **Rasgo observado y limitación:** No se observan rasgos relevantes para identificación. La mayor limitación es que existe poca concentración de partículas.
 - **Autoría:** Propia 
 
 ### Imagen 4 — Proceso de centrifugación
@@ -251,10 +251,10 @@ Hay que prestar especial atención a la hora de preparar la tinción, ya que es 
 
 ![Campo microscópico teñido con centrifugación](../assets/P03/05_campo_tenido_con_centrifugacion.jpg)
 - **Texto alternativo:** Campo microscópico de la preparación teñida tras centrifugación.
-- **Pie de foto:** [Describe el campo, identifica la fracción observada y registra el aumento.]
-- **Rasgo observado y limitación:** [Completa; no infieras movilidad ni viabilidad tras la concentración.]
+- **Pie de foto:** Campo en microscopio óptico claro con el objetivo de 40x.
+- **Rasgo observado y limitación:** No permite observar la movilidad y puede crear artefactos con mayor facilidad.
 - **Autoría:** Propia
-- **Modalidad no realizada:** [Escribe «No aplica» y explica el motivo, si no se realizó esta preparación.]
+- **Modalidad no realizada:** No aplica.
 
 ## 12. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -292,7 +292,8 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 4. **Conclusiones:** Comparando la misma muestra en fresco en P02 con la preparación teñida directa de P03, ¿qué información aporta cada modalidad y cuál permitió describir mejor los rasgos observados? Si también centrifugaste, explica qué añadió esa preparación y qué limitación tuvo. Sustenta la conclusión con tus evidencias reales.
 
-   La información más relevante que aporta la observación en fresco de la P02 es la visualización de la movilidad e integridad de microorganismos, aunque en mi caso no se observara, y la muestra teñida permite observar la morfología de los hallazgos 
+   La información más relevante que aporta la observación en fresco de la P02 es la visualización de la movilidad e integridad de microorganismos, aunque en mi caso no se observara, y la muestra teñida permite observar la morfología de los hallazgos que puedan ser observados.
+   La que mejor permitió describir los rasgos observados fue la teñida, principalmente porque el la P02 no se detectaron hallazgos. Además, la muestra centrifugada y teñida permite obtener una mayor concentración de hallazgos y, con ello, una mejor identificación de los elementos en el campo que se observa al microscopio.
 
 6. **Aprendizaje y transferencia:** ¿En qué situación elegirías observar la muestra sin tinción y sin centrifugar, sin tinción y centrifugada, teñida y sin centrifugar, o teñida y centrifugada? Justifica cada elección según el objetivo de observación y las limitaciones de la muestra; en la preparación centrifugada no infieras movilidad ni viabilidad.
 
