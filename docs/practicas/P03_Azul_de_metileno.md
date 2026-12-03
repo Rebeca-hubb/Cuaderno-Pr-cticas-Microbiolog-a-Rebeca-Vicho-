@@ -185,9 +185,11 @@ En esta práctica espero encontrar más cuerpos que los observados en la prepara
 
 | Campo o elemento observado | Aspecto tras la tinción | ¿Qué detalle permite apreciar? | Limitación o duda |
 |---|---|---|---|
-| [Observación 1] | [Completa] | [Completa] | [Completa] |
-| [Observación 2] | [Completa] | [Completa] | [Completa] |
-| [Observación 3] | [Completa] | [Completa] | [Completa] |
+| Detritus orgánico, flóculos de materia orgánica, restos celulares y agregados bacterianos o biopelícula desprendida. | Agregados y partículas teñidas de azul-violeta oscuro | Los grumos más grandes tienen aspecto irregular, típico de restos y flóculos | No hay |
+| Bacterias sueltas | Puntos muy pequeños aislados | - | A 40x las bacterias individuales están en el límite de resolución, así que no se pueden afirmar con seguridad. |
+| Fragmento de fibra, un resto de alga o un microorganismo/protozoo deformado | Estructura curvada con una "C" azul oscura. | Pequeña partícula o célula teñida con un filamento fino curvo asociado. | Con esta imagen no se puede determinar. |
+| Fibras o restos vegetales o algún contaminante. | Fragmentos rosados/magenta. | - | El azul de metileno puede dar metacromasia (tonos rosados o púrpuras) en ciertos materiales, como gránulos, mucílago o restos. |
+| Fibras textiles, celulosa o hifas/restos filamentosos, comunes en agua urbana. | Filamentos finos y oscuros. | - | No hay. |
 
 ## 10. Comparación con la observación en fresco [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -264,7 +266,8 @@ Hay que prestar especial atención a la hora de preparar la tinción, ya que es 
 
 Interpreta los resultados de la tinción usando los controles de calidad, las observaciones y la comparación con P02. Explica qué información se hizo más visible, qué posible artefacto o limitación introdujo el colorante y por qué la tinción no permite por sí sola una identificación definitiva.
 
-[Escribe aquí tu interpretación técnica.]
+En la muestra teñida con el azul de metileno sin centrifugar no se encontraron hallazgos relevantes, sin embargo, tras la centrifugación de la muestra y posterior tinción con el mismo colorante sí se distinguieron hallazgos, aunque varios de ellos sin confirmación debido a la baja calidad y a la falta de mayor aumento. Por ello, aunque el colorante no dio muchos artefactos, no se puede dar por sí sola una identificación definitiva al no observarse con claridad los elementos que se observan en el campo y por no tener conocimientos necesarios para su interpretación.
+Al contrario que en la práctica 02, donde no se detectaron hallazgos relevantes, en esta práctica gracias a la tinción sí se han podido encontrar más.
 
 ## 14. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -284,13 +287,14 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 2. **Interpretación:** Compara los campos teñidos directo y tras centrifugación (imágenes 3 y 5), si realizaste ambas modalidades. ¿Qué diferencias de contraste o morfología observaste? Contrástalas con el anexo sin convertir la semejanza en una identificación confirmada; no infieras movilidad ni viabilidad tras centrifugar.
 
-   ........................................
+   Existe una notable diferencia entre el campo teñido directo y el campo teñido tras la centrifugación, haciendo más fácil la identificación o el encuentro de hallazgos.
+   No se observó movilidad ni viabilidad en ninguno de los dos campos.
 
-3. **Conclusiones:** Comparando la misma muestra en fresco en P02 con la preparación teñida directa de P03, ¿qué información aporta cada modalidad y cuál permitió describir mejor los rasgos observados? Si también centrifugaste, explica qué añadió esa preparación y qué limitación tuvo. Sustenta la conclusión con tus evidencias reales.
+4. **Conclusiones:** Comparando la misma muestra en fresco en P02 con la preparación teñida directa de P03, ¿qué información aporta cada modalidad y cuál permitió describir mejor los rasgos observados? Si también centrifugaste, explica qué añadió esa preparación y qué limitación tuvo. Sustenta la conclusión con tus evidencias reales.
 
-   [Respuesta del alumnado]
+   La información más relevante que aporta la observación en fresco de la P02 es la visualización de la movilidad e integridad de microorganismos, aunque en mi caso no se observara, y la muestra teñida permite observar la morfología de los hallazgos 
 
-4. **Aprendizaje y transferencia:** ¿En qué situación elegirías observar la muestra sin tinción y sin centrifugar, sin tinción y centrifugada, teñida y sin centrifugar, o teñida y centrifugada? Justifica cada elección según el objetivo de observación y las limitaciones de la muestra; en la preparación centrifugada no infieras movilidad ni viabilidad.
+6. **Aprendizaje y transferencia:** ¿En qué situación elegirías observar la muestra sin tinción y sin centrifugar, sin tinción y centrifugada, teñida y sin centrifugar, o teñida y centrifugada? Justifica cada elección según el objetivo de observación y las limitaciones de la muestra; en la preparación centrifugada no infieras movilidad ni viabilidad.
 
    Para observar microorganismos vivos y su movimiento elegiría la muestra sin tinción y sin centrifugar para no interferir en la movilidad de estos.
    Si es para observar la morfología de microorganismos me decantaría por la muestra teñida sin centrifugar, ya que la centrifugada creo que puede interferir en el resultado o modificar alguna estructura.
@@ -310,7 +314,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Interpretación | [Apartado 13](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P03_Azul_de_metileno.md#13-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones correctoras | [Apartado 12](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P03_Azul_de_metileno.md#12-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos aplicada | Todos los residuos al ser clasificados como asimilables a urbanos se desecharon en el contenedor del laboratorio a excepción de los portaobjetos utilizados, desechados en el contenedor de residuos cortopunzantes |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregado |
 
 ## Referencia técnica
 
