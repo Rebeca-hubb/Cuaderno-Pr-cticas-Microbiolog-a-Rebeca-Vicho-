@@ -215,19 +215,14 @@ Añade las imágenes propias después de realizar la práctica y en el orden cro
 ![Limpieza del puesto y eliminación de residuos](../assets/P02/05_limpieza_eliminación.jpg)
 - **Texto alternativo:** Puesto de trabajo limpio y residuos de la práctica separados según la ruta del centro.
 - **Pie de foto:** Tras finalizar la práctica, los portaobjetos se eliminaron en el contenedor de residuos cortopunzantes, mientras que la pipeta Pasteur y el papel de filtro de eliminaron en el contenedor de residuos asimilables a urbanos, el microscopio se colocó en su lugar y, finalmente, la muestra de agua se guardó para seguir haciendo prácticas.
-- **Imagen del alumnado:** 
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
-
+|---|---|---|---|
 | No recoger agua estancada | No tenía conocimiento de que el agua de las fuentes urbanas estaba tratada | Observar esa muestra sabiendo que ni iba a encontrar microorganismos vivos | Sí |
-
 | Volumen distinto en la centrifugación | Cambio de procedimiento | Cambiar en el protocolo el volumen que centrifugar | No |
 
-| Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? | 
-| No recoger agua estancada | No tenía conocimiento de que el agua de las fuentes urbanas estaba tratada | Observar esa muestra sabiendo que ni iba a encontrar microorganismos vivos | Sí | 
-| Volumen distinto en la centrifugación | Cambio de procedimiento | Cambiar en el protocolo el volumen que centrifugar | No | 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta los hallazgos usando las características observadas, los controles de calidad y las evidencias visuales. Distingue con claridad entre una identificación orientativa, una hipótesis y una conclusión que no puede sostenerse con la información disponible. Explica también si el movimiento observado podría deberse a corrientes, vibración o movimiento browniano.
