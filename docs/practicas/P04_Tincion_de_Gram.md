@@ -98,36 +98,67 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 | Características del producto o resultado final | [Código de cepa/colonia, aspecto del frotis, secuencia y tiempos aplicados, controles, reacción tintorial, morfología y limitaciones] |
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 > Añade entre cinco y ocho imágenes propias de las fases realizadas y autorizadas. No incluyas rostros, datos personales ni etiquetas sensibles. Si alguna imagen procede de material docente o de una alternativa, identifica su origen y no la presentes como ejecución propia.
-### Imagen 1 — Colonia didáctica asignada
-**Archivo previsto:** `../assets/P04/colonia_didactica_asignada_01.jpg`
-![Colonia didáctica asignada para la tinción de Gram](../assets/P04/colonia_didactica_asignada_01.jpg)
-**Pie de foto técnico:** [Describe la colonia y añade su código docente, sin datos sensibles.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja / material docente autorizado]
-### Imagen 2 — Preparación del frotis
-**Archivo previsto:** `../assets/P04/preparacion_frotis_desde_colonia_02.jpg`
-![Preparación del frotis a partir de la colonia didáctica](../assets/P04/preparacion_frotis_desde_colonia_02.jpg)
-**Pie de foto técnico:** [Describe la preparación real del frotis y el paso de fijación aplicado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
-### Imagen 3 — Aplicación de colorantes y mordiente
-**Archivo previsto:** `../assets/P04/aplicacion_colorante_y_lugol_03.jpg`
-![Aplicación del colorante primario y Lugol en el puente de tinción](../assets/P04/aplicacion_colorante_y_lugol_03.jpg)
-**Pie de foto técnico:** [Describe la fase de tinción que realmente se observa.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
-### Imagen 4 — Decoloración y contraste
-**Archivo previsto:** `../assets/P04/decoloracion_y_safranina_04.jpg`
-![Decoloración y aplicación del colorante de contraste en la tinción de Gram](../assets/P04/decoloracion_y_safranina_04.jpg)
-**Pie de foto técnico:** [Describe la decoloración y/o el contraste sin anticipar el resultado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
-### Imagen 5 — Campo microscópico de la preparación teñida a 40x
-**Archivo previsto:** `../assets/P04/campo_microscopico_40x_05.jpg`
-![Campo microscópico de la preparación teñida a 40x](../assets/P04/campo_microscopico_40x_05.jpg)
-**Pie de foto técnico:** [Describe el campo y registra el objetivo y el aumento observado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
-### Imagen 6 — Campo microscópico de la preparación teñida a 100x
-**Archivo previsto:** `../assets/P04/campo_microscopico_100x_06.jpg`
-![Campo microscópico de la preparación teñida a 100x](../assets/P04/campo_microscopico_100x_06.jpg)
-**Pie de foto técnico:** [Describe el campo y registra el objetivo, el aumento y si utilizaste aceite de inmersión.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+### Imagen 1 — Cultivo o colonias que se van a sembrar
+
+**Archivo previsto:** `../assets/P11/cultivo_o_colonia_asignada_01.jpg`
+
+![Cultivo o colonia asignada para la siembra](../assets/P11/cultivo_o_colonia_asignada_01.jpg)
+
+**Pie de foto técnico:** Cultivo de Corynebacterium en placa agar nutritivo.
+**Autoría y procedencia:** Propia.
+
+### Imagen 2 — Siembra en estría en superficie inclinada (tubo A)
+
+**Archivo previsto:** `../assets/P11/estria_en_superficie_inclinada_tubo_a_02.jpg`
+
+![Siembra en estría sobre la superficie inclinada del tubo A](../assets/P11/estria_en_superficie_inclinada_tubo_a_02.jpg)
+
+**Pie de foto técnico:** Se deposita el inóculo en la parte inferior de la superficie y se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.
+**Autoría y procedencia:** Propia 
+
+### Imagen 3 — Siembra en picadura en tubo recto (tubo B)
+
+**Archivo previsto:** `../assets/P11/picadura_en_tubo_recto_b_03.jpg`
+
+![Siembra por picadura en el medio sólido recto del tubo B](../assets/P11/picadura_en_tubo_recto_b_03.jpg)
+
+**Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.
+**Autoría y procedencia:** Propia 
+
+### Imagen 4 — Siembra en picadura y estría (tubo C)
+
+**Archivo previsto:** `../assets/P11/picadura_y_estria_tubo_c_04.jpg`
+
+![Siembra combinada por picadura y estría en el tubo C](../assets/P11/picadura_y_estria_tubo_c_04.jpg)
+
+**Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.Se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.
+**Autoría y procedencia:** Propia.
+
+### Imagen 5 — Resultado tras incubación de la siembra en estría (tubo A)
+
+**Archivo previsto:** `../assets/P11/resultado_estria_tubo_a_tras_incubacion_05.jpg`
+
+![Resultado tras incubación de la siembra en estría del tubo A](../assets/P11/resultado_estria_tubo_a_tras_incubacion_05.jpg)
+
+**Pie de foto técnico:** Se observa el crecimiento en forma de estrías.
+
+### Imagen 6 — Resultado tras incubación de la siembra en picadura (tubo B)
+
+**Archivo previsto:** `../assets/P11/resultado_picadura_tubo_b_tras_incubacion_06.jpg`
+
+![Resultado tras incubación de la siembra por picadura del tubo B](../assets/P11/resultado_picadura_tubo_b_tras_incubacion_06.jpg)
+
+**Pie de foto técnico:** Se observa el crecimiento de la bacteria en el lugar donde se realizo la picadura.
+
+### Imagen 7 — Resultado tras incubación de la siembra en picadura y estría (tubo C)
+
+**Archivo previsto:** `../assets/P11/resultado_picadura_y_estria_tubo_c_tras_incubacion_07.jpg`
+
+![Resultado tras incubación de la siembra combinada por picadura y estría del tubo C](../assets/P11/resultado_picadura_y_estria_tubo_c_tras_incubacion_07.jpg)
+
+**Pie de foto técnico:** Se observa crecimiento tanto en la picadura como en las estrías que se realizan posteriormente al sacar la picadura.
+
+---
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
@@ -141,6 +172,7 @@ Valora razonadamente en qué medida el procedimiento aplicado y el resultado obt
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con datos, observaciones o imágenes incluidas en tu cuaderno.
+
 **1. Procedimiento:** ¿Qué paso de la secuencia de Gram consideras más determinante para no alterar la reacción tintorial y cómo verificaste que se controló adecuadamente?
 
    El paso más determinante es la decoloración con alcohol, ya que es fundamental controlar el tiempo para evitar alterar el resultado de la tinción. Si se prolonga demasiado, las bacterias Gram positivas pueden perder el color violeta. Para evitarlo, controlé el tiempo de aplicación y realicé los lavados siguiendo el procedimiento indicado.
