@@ -145,7 +145,7 @@ Detén la decoloración, tras el tiempo indicado, añadiendo agua con el frasco 
 
 **Archivo previsto:** `../assets/P04/campo_microscopico_40x_05.jpg`
 
-![Campo microscópico de la preparación teñida a 40x](../assets/P04/campo_microscopico_40x_05.jpg)
+![Campo microscópico de la preparación teñida a 40x](../assets/P04/campo_microscopico_100x_06.jpg)
 
 **Pie de foto técnico:** Colonia de Streptococcus grampositivos agrupados en racimos. Observado en el microscopio a un aumento de x40.
 **Autoría y procedencia:** Propia.
@@ -154,7 +154,7 @@ Detén la decoloración, tras el tiempo indicado, añadiendo agua con el frasco 
 
 **Archivo previsto:** `../assets/P04/campo_microscopico_100x_06.jpg`
 
-![Campo microscópico de la preparación teñida a 100x](../assets/P04/campo_microscopico_100x_06.jpg)
+![Campo microscópico de la preparación teñida a 100x](../assets/P04/campo_microscopico_40x_05.jpg)
 
 **Pie de foto técnico:** Colonia de Streptococcus grampositivos agrupados en racimos. Observado en el microscopio a un aumento de x100,utilizando el aceite de inmersión.
 **Autoría y procedencia:** Propia.
@@ -163,7 +163,7 @@ Detén la decoloración, tras el tiempo indicado, añadiendo agua con el frasco 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| La observación al microscopio en el aumento de 100x con aceite de inmersión no es clara  | Superposición del cubreobjetos para la observación por malentendido en la explicación del profesor responsable | Se propone realizar de nuevo la actividad | Sí, la identificación de bacterias fue complicada debido a lo ocurrido. |
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 Interpreta la morfología, disposición y reacción tintorial observadas. Explica si los controles permiten aceptar la práctica, qué efecto tendría una sobredecoloración o una decoloración insuficiente y por qué el resultado no equivale a una identificación definitiva de especie.
 [Escribe aquí tu interpretación técnica.]
