@@ -363,7 +363,7 @@ Porque al retirar el hilo por el mismo canal se evita ensanchar o desviar la pic
 | --- | --- |
 | Código de práctica | P11 |
 | Fecha de entrega | 18/11/26 |
-| Enlace o ubicación de las evidencias | [Escribe aquí] |
+| Enlace o ubicación de las evidencias | [Evidencias](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P11_Siembra_picadura_y_estria.md#10-evidencias-visuales) |
 | Modalidad declarada | Ejecución real supervisada |
 | Procedimiento técnico consultado | [PNT-010. Manipulación aséptica en bacteriología, v1.2](#pnt-010) |
 | Control o referencia utilizada | La práctica se realiza de forma real y supervisada con el cultivo docente previo y la colonia asignada para la sesión; Aplica las indicaciones de seguridad y manipulación aséptica del [PNT-010. Manipulación aséptica en bacteriología](#pnt-010) durante la preparación, apertura y cierre de los tubos y el uso del instrumental; Se deben prevenir la punción accidental, la generación de aerosoles, la rotura del tubo, las contaminaciones y la exposición a material biológico; No se abrirán, manipularán ni reincubarán tubos fuera de las indicaciones del [PNT-010](#pnt-010) y de la supervisión docente; Deposita los residuos en los contenedores indicados para la práctica; no deduzcas la clasificación por la apariencia del material. |
