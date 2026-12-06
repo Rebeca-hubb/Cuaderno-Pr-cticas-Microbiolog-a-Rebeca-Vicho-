@@ -189,13 +189,13 @@ En los tres procedimientos, mantén la manipulación aséptica y la apertura/cie
 | Cultivo previo y colonia asignada | Cultivo previo: Cultivo en placa de Petri con medio agar nutritivo de Staphylococcus |
 | Medio y disposición de cada tubo | A: medio sólido inclinado; B: medio sólido recto; C: medio sólido inclinado |
 | Controles o comparación docente | No aplica |
-| Límite de lectura indicado para la sesión | [Escribe aquí] |
+| Límite de lectura indicado para la sesión | No ha sido indicado |
 
 ### [ALUMNADO · RELLENABLE] Decisión de seguridad
 
 > Indica la medida de seguridad que consideras más importante para esta actividad y explica brevemente por qué.
 
-[Escribe aquí]
+La medida más importante en esta actividad es conseguir la zona aséptica y trabajar en todo momento en condiciones que permitan evitar la contaminación de los cultivos.
 
 ---
 
@@ -235,45 +235,65 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ### Imagen 1 — Cultivo o colonias que se van a sembrar
 
-![Cultivo o colonias que se van a sembrar](../assets/P11/01_colonia.jpg)
-**Pie de foto técnico:** [Describe el cultivo y señala la colonia seleccionada.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Archivo previsto:** `../assets/P11/cultivo_o_colonia_asignada_01.jpg`
+
+![Cultivo o colonia asignada para la siembra](../assets/P11/cultivo_o_colonia_asignada_01.jpg)
+
+**Pie de foto técnico:** Cultivo de Corynebacterium en placa agar nutritivo.
+**Autoría y procedencia:** Propia.
 
 ### Imagen 2 — Siembra en estría en superficie inclinada (tubo A)
 
-![Siembra en estría tubo A](../assets/P11/02_siembra_en_estria.jpg)
-**Pie de foto técnico:** [Describe la trayectoria realizada sobre la superficie.]<br>
+**Archivo previsto:** `../assets/P11/estria_en_superficie_inclinada_tubo_a_02.jpg`
+
+![Siembra en estría sobre la superficie inclinada del tubo A](../assets/P11/estria_en_superficie_inclinada_tubo_a_02.jpg)
+
+**Pie de foto técnico:** Se deposita el inóculo en la parte inferior de la superficie y se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.
 **Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
 
 ### Imagen 3 — Siembra en picadura en tubo recto (tubo B)
 
-![Siembra picadura tubo B](../assets/P11/03_siembra_en_picadura.jpg)
-**Pie de foto técnico:** [Describe la trayectoria de entrada y retirada del hilo.]<br>
+**Archivo previsto:** `../assets/P11/picadura_en_tubo_recto_b_03.jpg`
+
+![Siembra por picadura en el medio sólido recto del tubo B](../assets/P11/picadura_en_tubo_recto_b_03.jpg)
+
+**Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.
 **Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
 
 ### Imagen 4 — Siembra en picadura y estría (tubo C)
 
-![Siembra en picadura y estría](../assets/P11/04_siembra_en_C.jpg)
-**Pie de foto técnico:** [Describe por separado la picadura y la estría superficial.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Archivo previsto:** `../assets/P11/picadura_y_estria_tubo_c_04.jpg`
+
+![Siembra combinada por picadura y estría en el tubo C](../assets/P11/picadura_y_estria_tubo_c_04.jpg)
+
+**Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intentar seguir la misma trayectoria de entrada, para no romper el agar.Se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.
+**Autoría y procedencia:** Propia.
 
 ### Imagen 5 — Resultado tras incubación de la siembra en estría (tubo A)
 
-![Resultado tubo A](../assets/P11/05_resultado_tuboA.jpg)
-**Pie de foto técnico:** [Describe el crecimiento observado en la superficie inclinada o indica que no se observa.]<br>
-**Qué demuestra y qué no permite concluir:** [Escribe aquí]
+**Archivo previsto:** `../assets/P11/resultado_estria_tubo_a_tras_incubacion_05.jpg`
+
+![Resultado tras incubación de la siembra en estría del tubo A](../assets/P11/resultado_estria_tubo_a_tras_incubacion_05.jpg)
+
+**Pie de foto técnico:** Se observa el crecimiento en forma de estrías.
 
 ### Imagen 6 — Resultado tras incubación de la siembra en picadura (tubo B)
 
-![Resultado tubo B](../assets/P11/06_resultado_tuboB.jpg)
-**Pie de foto técnico:** [Describe el crecimiento observado en la trayectoria de picadura o indica que no se observa.]<br>
-**Qué demuestra y qué no permite concluir:** [Escribe aquí]
+**Archivo previsto:** `../assets/P11/resultado_picadura_tubo_b_tras_incubacion_06.jpg`
+
+![Resultado tras incubación de la siembra por picadura del tubo B](../assets/P11/resultado_picadura_tubo_b_tras_incubacion_06.jpg)
+
+**Pie de foto técnico:** Se observa el crecimiento de la bacteria en el lugar donde se realizo la picadura.
 
 ### Imagen 7 — Resultado tras incubación de la siembra en picadura y estría (tubo C)
 
-![Resultado tubo C](../assets/P11/07_resultado_tuboC.jpg)
-**Pie de foto técnico:** [Describe por separado el crecimiento en profundidad y en la superficie inclinada, o indica que no se observa.]<br>
-**Qué demuestra y qué no permite concluir:** [Escribe aquí]
+**Archivo previsto:** `../assets/P11/resultado_picadura_y_estria_tubo_c_tras_incubacion_07.jpg`
+
+![Resultado tras incubación de la siembra combinada por picadura y estría del tubo C](../assets/P11/resultado_picadura_y_estria_tubo_c_tras_incubacion_07.jpg)
+
+**Pie de foto técnico:** Se observa crecimiento tanto en la picadura como en las estrías que se realizan posteriormente al sacar la picadura.
+
+---
 
 ---
 
@@ -346,8 +366,8 @@ Porque al retirar el hilo por el mismo canal se evita ensanchar o desviar la pic
 | Enlace o ubicación de las evidencias | [Escribe aquí] |
 | Modalidad declarada | Ejecución real supervisada |
 | Procedimiento técnico consultado | [PNT-010. Manipulación aséptica en bacteriología, v1.2](#pnt-010) |
-| Control o referencia utilizada | [Escribe aquí] |
-| Ruta de residuos o cierre de actividad | [Escribe aquí] |
+| Control o referencia utilizada | La práctica se realiza de forma real y supervisada con el cultivo docente previo y la colonia asignada para la sesión; Aplica las indicaciones de seguridad y manipulación aséptica del [PNT-010. Manipulación aséptica en bacteriología](#pnt-010) durante la preparación, apertura y cierre de los tubos y el uso del instrumental; Se deben prevenir la punción accidental, la generación de aerosoles, la rotura del tubo, las contaminaciones y la exposición a material biológico; No se abrirán, manipularán ni reincubarán tubos fuera de las indicaciones del [PNT-010](#pnt-010) y de la supervisión docente; Deposita los residuos en los contenedores indicados para la práctica; no deduzcas la clasificación por la apariencia del material. |
+| Ruta de residuos o cierre de actividad | No aplica |
 | Autoevaluación | En proceso |
 
 ---
