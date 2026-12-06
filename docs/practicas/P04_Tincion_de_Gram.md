@@ -126,7 +126,8 @@ Detén la decoloración, tras el tiempo indicado, añadiendo agua con el frasco 
 
 **Archivo previsto:** `../assets/P04/aplicacion_colorante_y_lugol_03.jpg`
 
-![Aplicación del colorante primario y Lugol en el puente de tinción](../assets/P04/aplicacion_colorante_y_lugol_03.jpg)
+![Aplicación del colorante primario y Lugol en el puente de tinción](../assets/P04/aplicacion_lugol_03.jpg)
+![Aplicación del colorante primario y Lugol en el puente de tinción](../assets/P04/aplicacion_colorante_03.jpg)
 
 **Pie de foto técnico:** Con el portaobjetos sobre el puente de tinción completamente seco, se le añade una cantidad de colorante primario que tape todo la muestra y se mantiene durante 1 minuto, pasado el minuto se limpia con agua destilada, este mismo proceso se lleva acabo con el lugol.
 **Autoría y procedencia:** Compartida con el grupo.
