@@ -126,7 +126,7 @@ Los diez tubos requieren en total 4,55 mL de la disolución de cloruro de bario 
 | --- | --- |
 | Objetivo de la actividad | Preparar diez patrones químicos de turbidez de McFarland según la tabla de P15. |
 | Código del lote docente | [Escribe aquí] |
-| Ácido sulfúrico: concentración inicial, base/unidad y densidad cuando corresponda | [Escribe aquí] |
+| Ácido sulfúrico: concentración inicial, base/unidad y densidad cuando corresponda | Concentración inicial del 25%. |
 | Cloruro de bario dihidratado: identidad y lote | [Escribe aquí] |
 | Fecha de preparación | [dd/mm/aaaa] |
 | Profesorado responsable de autorizar la preparación | [Escribe aquí] |
