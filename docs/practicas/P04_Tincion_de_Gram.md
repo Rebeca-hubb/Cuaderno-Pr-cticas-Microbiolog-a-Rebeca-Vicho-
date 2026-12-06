@@ -204,7 +204,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Modalidad y origen del material o evidencia | Real autorizada |
 | Kit, reactivos y lotes o referencias | Kit tinción de Gram: suero fisiológico estéril, agua destilada y kit vigente con cristal violeta, Lugol y safranina. |
 | Controles | Kit de Gram vigente, reactivos identificados y FDS disponibles; colonia de procedencia conocida, identificada con código docente y autorizada; frotis fino, homogéneo, seco y fijado según las condiciones autorizadas; secuencia y lavados realizados en el orden establecido; ausencia de sobredecoloración, precipitados u otros artefactos que invaliden la lectura; imagen o esquema suficiente para apoyar la clasificación, con pie de foto técnico y origen declarado. |
-| Resultado | Apartado 9.1 |
+| Resultado | [Apartado 9.1](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P04_Tincion_de_Gram.md#9-observaciones-y-resultados-alumnado--rellenable--durante) |
 | Interpretación | [Apartado 12](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P04_Tincion_de_Gram.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones correctoras | Apartado 11 |
 | Ruta de residuos aplicada | Residuos químicos del kit de la tinción de Gram: Residuos químicos; Papel de filtro: Urbanos; Papel absorbente: Urbanos |
