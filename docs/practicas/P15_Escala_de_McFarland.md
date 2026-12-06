@@ -23,11 +23,11 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 ### [ALUMNADO · RELLENABLE] Datos de realización
 | Campo | Registro del alumnado |
 | --- | --- |
-| Nombre y apellidos | [Escribe aquí] |
-| Grupo / pareja de trabajo | [Escribe aquí] |
+| Nombre y apellidos | Rebeca Vicho Píriz |
+| Grupo / pareja de trabajo | Equipo: Rebeca Vicho, Miriam García, Ariadna Seguro, Paula Escobar, Cristina Manzano y Diego Pacheco. |
 | Fecha de realización | [dd/mm/aaaa] |
 | Fecha de preparación | [dd/mm/aaaa] |
-| Rol desempeñado | [Cálculos / preparación de disoluciones / distribución en tubos / registro] |
+| Rol desempeñado | Cálculos |
 | Modalidad | Preparación real en el laboratorio docente |
 | Código del lote docente | [Escribe aquí, sin datos personales] |
 ---
