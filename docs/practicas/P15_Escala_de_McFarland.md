@@ -25,8 +25,8 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 | --- | --- |
 | Nombre y apellidos | Rebeca Vicho Píriz |
 | Grupo / pareja de trabajo | Equipo: Rebeca Vicho, Miriam García, Ariadna Seguro, Paula Escobar, Cristina Manzano y Diego Pacheco. |
-| Fecha de realización | [dd/mm/aaaa] |
-| Fecha de preparación | [dd/mm/aaaa] |
+| Fecha de realización | 02/12/2026 |
+| Fecha de preparación | 02/12/2026 |
 | Rol desempeñado | Cálculos |
 | Modalidad | Preparación real en el laboratorio docente |
 | Código del lote docente | [Escribe aquí, sin datos personales] |
@@ -66,11 +66,11 @@ Completa antes de empezar:
 ### [ALUMNADO · RELLENABLE] Comprobación previa
 | Verificación | Sí / No / No aplica | Observación o referencia |
 | --- | --- | --- |
-| El profesorado confirmó los reactivos exactos, concentración inicial y cantidad | [ ] | [Escribe aquí] |
-| Se consultaron las FDS de los productos utilizados | [ ] | [Escribe aquí] |
-| Se comunicaron EPI, supervisión y medios de emergencia | [ ] | [Escribe aquí] |
-| Se confirmó la ruta de residuos químicos antes de empezar | [ ] | [Escribe aquí] |
-| Están disponibles diez tubos de 15 mL y el material/equipo requerido | [ ] | [Escribe aquí] |
+| El profesorado confirmó los reactivos exactos, concentración inicial y cantidad | Sí | Todo estaba correcto |
+| Se consultaron las FDS de los productos utilizados | No | Se debería haber consultado |
+| Se comunicaron EPI, supervisión y medios de emergencia | Sí |Tanto dentro del equipo como el profesor advirtieron de los medidas de seguridad que se debían seguir para llevar a cabo la práctica con seguridad |
+| Se confirmó la ruta de residuos químicos antes de empezar | Sí | El material contaminado con residuos químicos siguieron su ruta específica de gestión de residuos |
+| Están disponibles diez tubos de 15 mL y el material/equipo requerido | Sí | El material estaba preparado antes de proceder con la actividad |
 ---
 ## 5. Fundamento técnico
 La reacción entre las disoluciones de cloruro de bario dihidratado y ácido sulfúrico produce sulfato de bario en suspensión. La proporción de las dos disoluciones cambia de un tubo a otro y genera el gradiente de turbidez de la escala.
@@ -79,7 +79,10 @@ Se preparan 110 mL de ácido sulfúrico al 1 % (p/v) a partir de la concentraci�
 ### [ALUMNADO · RELLENABLE] Predicción razonada
 Antes de comenzar, responde:
 > ¿Por qué la turbidez de esta escala no representa una medida de células viables? Explica qué material se mezcla y qué producto observado genera el gradiente.
-[Escribe aquí]
+
+La escala de McFarland no representa una medida de células viables porque mide la turbidez de una suspensión bacteriana, sin dinguir entre bacterias vivas y muertas.
+Se mezclan cloruro de bario y ácido sulfúrico, que al reaccionar precipitan sulfato de bario, el responsable del gradiente que se forma.
+
 ---
 ## 6. Flujo de trabajo y criterios de calidad
 ### Flujo general
@@ -98,7 +101,7 @@ El procedimiento específico de esta práctica comprende diez niveles y diez tub
 6. Cierra los tubos y homogeneiza cada uno con el vórtex si así lo indica el profesorado; evita salpicaduras y aerosoles.
 7. Observa el gradiente, etiqueta el lote con código y fecha, registra las incidencias y entrega los residuos a la ruta química autorizada.
 | Nivel McFarland | Cloruro de bario dihidratado al 1,175 % (p/v) | Ácido sulfúrico al 1 % (p/v) |
-| --- | ---: | ---: |
+| --- | --- | --- |
 | 0,5 | 0,05 mL | 9,95 mL |
 | 1 | 0,1 mL | 9,9 mL |
 | 2 | 0,2 mL | 9,8 mL |
@@ -128,24 +131,32 @@ Los diez tubos requieren en total 4,55 mL de la disolución de cloruro de bario 
 | Código del lote docente | [Escribe aquí] |
 | Ácido sulfúrico: concentración inicial, base/unidad y densidad cuando corresponda | Concentración inicial del 25%. |
 | Cloruro de bario dihidratado: identidad y lote | [Escribe aquí] |
-| Fecha de preparación | [dd/mm/aaaa] |
-| Profesorado responsable de autorizar la preparación | [Escribe aquí] |
+| Fecha de preparación | 02/12/2026 |
+| Profesorado responsable de autorizar la preparación | Antonio Paredes de la Sal |
 | Material biológico utilizado | No se utiliza en esta práctica. |
 ### [ALUMNADO · RELLENABLE] Decisión de seguridad
 > Nombra un riesgo químico de los reactivos y la medida de control indicada por el profesorado en las FDS y la evaluación de riesgos.
-[Escribe aquí]
+ El ácido sulfúrico concentrado puede causar quemaduras y el cloruro de bario dihidratado presenta toxicidad aguda.
+Según las FDS de cada reactivo:
+- Ácido sulfúrico: EN CASO DE CONTACTO CON LA PIEL (o el pelo): Quitar inmediatamente toda la
+ropa contaminada. Enjuagar la piel con agua [o ducharse]
+- Cloruro de bario: EN CASO DE INGESTIÓN: Llamar inmediatamente a un CENTRO DE TOXICO-
+LOGĺA/médico. EN CASO DE CONTACTO CON LOS OJOS: Enjuagar con agua cuidadosamente du-
+rante varios minutos. Quitar las lentes de contacto cuando estén presentes y
+pueda hacerse con facilidad. Proseguir con el lavado
+P330 Enjuagarse la boca.
 ---
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DESPUÉS]
 ### 8.1 Verificación previa
 Enumera los recursos utilizados y los residuos previstos. Escribe «No aplica» cuando corresponda. Para los residuos químicos con bario o ácido, sigue la ruta química definida por el centro; no los asignes a otra categoría por defecto.
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental |  |
-| Equipos |  |
-| Reactivos/materiales |  |
+| Instrumental | Probeta, tubos de vidrio, prepipeta de cremallera, pipeta de vidrio, papel de filtro, balanza, vidrio de reloj,  |
+| Equipos | - |
+| Reactivos/materiales | cloruro de bario deshidratado y ácido sulfúrico |
 | Residuo previsto | Tipo |
 |---|---|
-|  |  |
+| Material que ha estado en contacto con el ácido sulfúrico o el cloruro de bario | Residuo químico |
 **Residuo químico:** las disoluciones y los tubos con bario se entregan al recipiente o circuito químico indicado por el centro. No se vierten al desagüe.
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DESPUÉS]
 ### 9.1 Registro de observaciones y cálculos
