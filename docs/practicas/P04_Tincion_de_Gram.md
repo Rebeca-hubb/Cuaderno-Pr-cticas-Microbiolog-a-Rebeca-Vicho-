@@ -98,65 +98,65 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 | Características del producto o resultado final | [Código de cepa/colonia, aspecto del frotis, secuencia y tiempos aplicados, controles, reacción tintorial, morfología y limitaciones] |
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 > Añade entre cinco y ocho imágenes propias de las fases realizadas y autorizadas. No incluyas rostros, datos personales ni etiquetas sensibles. Si alguna imagen procede de material docente o de una alternativa, identifica su origen y no la presentes como ejecución propia.
-### Imagen 1 — Cultivo o colonias que se van a sembrar
+### Imagen 1 — Colonia didáctica asignada
 
-**Archivo previsto:** `../assets/P11/cultivo_o_colonia_asignada_01.jpg`
+**Archivo previsto:** `../assets/P04/colonia_didactica_asignada_01.jpg`
 
-![Cultivo o colonia asignada para la siembra](../assets/P11/cultivo_o_colonia_asignada_01.jpg)
+![Colonia didáctica asignada para la tinción de Gram](../assets/P04/colonia_didactica_asignada_01.jpg)
 
-**Pie de foto técnico:** Cultivo de Corynebacterium en placa agar nutritivo.
+**Pie de foto técnico:** Colonia de Streptococcus en agar nutritivo.
 **Autoría y procedencia:** Propia.
 
-### Imagen 2 — Siembra en estría en superficie inclinada (tubo A)
+### Imagen 2 — Preparación del frotis
 
-**Archivo previsto:** `../assets/P11/estria_en_superficie_inclinada_tubo_a_02.jpg`
+**Archivo previsto:** `../assets/P04/preparacion_frotis_desde_colonia_02.jpg`
 
-![Siembra en estría sobre la superficie inclinada del tubo A](../assets/P11/estria_en_superficie_inclinada_tubo_a_02.jpg)
+![Preparación del frotis a partir de la colonia didáctica](../assets/P04/preparacion_frotis_desde_colonia_02.jpg)
 
-**Pie de foto técnico:** Se deposita el inóculo en la parte inferior de la superficie y se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.
-**Autoría y procedencia:** Propia 
+**Pie de foto técnico:**  Deposita una gota de suero fisiológico estéril en el portaobjetos; con un asa estéril y enfriada, toma una pequeña porción de colonia y emulsiónala hasta obtener una suspensión homogénea.
+Extiende la suspensión en una capa fina y uniforme. Deja secar completamente al aire antes de fijar el frotis; evita que quede una preparación gruesa.
+Fija el frotis seco conforme a las condiciones autorizadas por el centro. Usa el mechero Bunsen solo si se ha autorizado esa forma de fijación y bajo supervisión.
+Coloca el portaobjetos horizontal en el puente y aplica cristal violeta durante el tiempo y volumen indicados por el inserto o etiqueta del kit.
+Lava suavemente con agua destilada según las instrucciones del kit; aplica Lugol durante el tiempo establecido por el centro y recoge los líquidos por la ruta comunicada.
+Enjuaga con ayuda del frasco lavador sin arrastrar el frotis y decolora con el reactivo especificado; sigue el modo y la duración autorizados, evitando salpicaduras y sobredecoloración.
+Detén la decoloración, tras el tiempo indicado, añadiendo agua con el frasco lavador. Aplica safranina durante el tiempo establecido y realiza el lavado final.
+**Autoría y procedencia:** Compartida con el grupo.
 
-### Imagen 3 — Siembra en picadura en tubo recto (tubo B)
+### Imagen 3 — Aplicación de colorantes y mordiente
 
-**Archivo previsto:** `../assets/P11/picadura_en_tubo_recto_b_03.jpg`
+**Archivo previsto:** `../assets/P04/aplicacion_colorante_y_lugol_03.jpg`
 
-![Siembra por picadura en el medio sólido recto del tubo B](../assets/P11/picadura_en_tubo_recto_b_03.jpg)
+![Aplicación del colorante primario y Lugol en el puente de tinción](../assets/P04/aplicacion_colorante_y_lugol_03.jpg)
 
-**Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.
-**Autoría y procedencia:** Propia 
+**Pie de foto técnico:** Con el portaobjetos sobre el puente de tinción completamente seco, se le añade una cantidad de colorante primario que tape todo la muestra y se mantiene durante 1 minuto, pasado el minuto se limpia con agua destilada, este mismo proceso se lleva acabo con el lugol.
+**Autoría y procedencia:** Compartida con el grupo.
 
-### Imagen 4 — Siembra en picadura y estría (tubo C)
+### Imagen 4 — Decoloración y contraste
 
-**Archivo previsto:** `../assets/P11/picadura_y_estria_tubo_c_04.jpg`
+**Archivo previsto:** `../assets/P04/decoloracion_y_safranina_04.jpg`
 
-![Siembra combinada por picadura y estría en el tubo C](../assets/P11/picadura_y_estria_tubo_c_04.jpg)
+![Decoloración y aplicación del colorante de contraste en la tinción de Gram](../assets/P04/decoloracion_y_safranina_04.jpg)
 
-**Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.Se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.
+**Pie de foto técnico:** La decoloración se realizo correctamente, ya que se puede observar que la muestra ha atrapado el colorante (sin excesos) .
+**Autoría y procedencia:** Compartida con el grupo.
+
+### Imagen 5 — Campo microscópico de la preparación teñida a 40x
+
+**Archivo previsto:** `../assets/P04/campo_microscopico_40x_05.jpg`
+
+![Campo microscópico de la preparación teñida a 40x](../assets/P04/campo_microscopico_40x_05.jpg)
+
+**Pie de foto técnico:** Colonia de Streptococcus grampositivos agrupados en racimos. Observado en el microscopio a un aumento de x40.
 **Autoría y procedencia:** Propia.
 
-### Imagen 5 — Resultado tras incubación de la siembra en estría (tubo A)
+### Imagen 6 — Campo microscópico de la preparación teñida a 100x
 
-**Archivo previsto:** `../assets/P11/resultado_estria_tubo_a_tras_incubacion_05.jpg`
+**Archivo previsto:** `../assets/P04/campo_microscopico_100x_06.jpg`
 
-![Resultado tras incubación de la siembra en estría del tubo A](../assets/P11/resultado_estria_tubo_a_tras_incubacion_05.jpg)
+![Campo microscópico de la preparación teñida a 100x](../assets/P04/campo_microscopico_100x_06.jpg)
 
-**Pie de foto técnico:** Se observa el crecimiento en forma de estrías.
-
-### Imagen 6 — Resultado tras incubación de la siembra en picadura (tubo B)
-
-**Archivo previsto:** `../assets/P11/resultado_picadura_tubo_b_tras_incubacion_06.jpg`
-
-![Resultado tras incubación de la siembra por picadura del tubo B](../assets/P11/resultado_picadura_tubo_b_tras_incubacion_06.jpg)
-
-**Pie de foto técnico:** Se observa el crecimiento de la bacteria en el lugar donde se realizo la picadura.
-
-### Imagen 7 — Resultado tras incubación de la siembra en picadura y estría (tubo C)
-
-**Archivo previsto:** `../assets/P11/resultado_picadura_y_estria_tubo_c_tras_incubacion_07.jpg`
-
-![Resultado tras incubación de la siembra combinada por picadura y estría del tubo C](../assets/P11/resultado_picadura_y_estria_tubo_c_tras_incubacion_07.jpg)
-
-**Pie de foto técnico:** Se observa crecimiento tanto en la picadura como en las estrías que se realizan posteriormente al sacar la picadura.
+**Pie de foto técnico:** Colonia de Streptococcus grampositivos agrupados en racimos. Observado en el microscopio a un aumento de x100,utilizando el aceite de inmersión.
+**Autoría y procedencia:** Propia.
 
 ---
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
