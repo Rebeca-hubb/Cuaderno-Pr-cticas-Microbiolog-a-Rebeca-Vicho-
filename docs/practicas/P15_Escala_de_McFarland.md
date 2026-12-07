@@ -246,7 +246,7 @@ Redacta una interpretación breve y fundamentada:
 | --- | --- |
 | Código de práctica | P15 |
 | Fecha de entrega | 02/12/2026 |
-| Enlace o ubicación de las evidencias | Apartado 10 |
+| Enlace o ubicación de las evidencias | [Apartado 10](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P15_Escala_de_McFarland.md#10-evidencias-visuales) |
 | Procedimiento aplicado | Procedimiento específico de P15 |
 | Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | [Escribe aquí] |
 | Cloruro de bario dihidratado: identidad, lote y FDS | [Escribe aquí] |
