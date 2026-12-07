@@ -250,7 +250,7 @@ Redacta una interpretación breve y fundamentada:
 | Procedimiento aplicado | Procedimiento específico de P15 |
 | Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | [Escribe aquí] |
 | Cloruro de bario dihidratado: identidad, lote y FDS | [Escribe aquí] |
-| Cálculos y fecha de preparación | [Escribe aquí] |
+| Cálculos y fecha de preparación | [Apartado 9](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P15_Escala_de_McFarland.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Código del lote y niveles preparados | Niveles preparados: | --- | --- | --- | 
 | 0,5 | 0,05 mL | 9,95 mL | 
 | 1 | 0,1 mL | 9,9 mL |
@@ -263,6 +263,6 @@ Redacta una interpretación breve y fundamentada:
 | 8 | 0,8 mL | 9,2 mL |
 | 9 | 0,9 mL | 9,1 mL | |
 | Incidencias y decisión sobre el producto | Apartado 11 |
-| Ruta química de residuos indicada por el centro | Apartado 9 |
+| Ruta química de residuos indicada por el centro | Apartado 8 |
 | Autoevaluación | Logrado |
 ---
