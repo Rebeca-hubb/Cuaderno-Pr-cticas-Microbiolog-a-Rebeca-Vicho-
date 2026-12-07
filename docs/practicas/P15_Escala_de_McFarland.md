@@ -151,7 +151,7 @@ P330 Enjuagarse la boca.
 Enumera los recursos utilizados y los residuos previstos. Escribe «No aplica» cuando corresponda. Para los residuos químicos con bario o ácido, sigue la ruta química definida por el centro; no los asignes a otra categoría por defecto.
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | Probeta, tubos de vidrio, prepipeta de cremallera, pipeta de vidrio, papel de filtro, balanza, vidrio de reloj,  |
+| Instrumental | Probeta, tubos de vidrio, prepipeta de cremallera, pipeta de vidrio, papel de filtro, balanza, vidrio de reloj, varilla agitadora, cucharilla, tapones de plástico, frasco de vidrio, agua destilada, vaso de precipitado, gradilla. |
 | Equipos | - |
 | Reactivos/materiales | cloruro de bario deshidratado y ácido sulfúrico |
 | Residuo previsto | Tipo |
@@ -163,43 +163,54 @@ Enumera los recursos utilizados y los residuos previstos. Escribe «No aplica» 
 Registra los datos de la preparación real realizada. Escribe «No aplica» en configuración de equipos cuando corresponda; no inventes datos que no estén disponibles.
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) |  |
-| Configuración de equipos (si procede) |  |
-| Características del producto o resultado final |  |
+| Cálculos (si procede) | Para preparar la disolución de ácido sulfúrico se utiliza la fórmula **\(C_1 \times V_1 = C_2 \times V_2\)**, donde c_1 es 25 (partimos de una solución al 25%), c_2 es 1 (queremos conseguir una disolución al 1%) y v_2 es 110 (el volumen de la disolución que queremos realizar es 110mL), por lo tanto siguiendo la fórmula, el v_1, o lo que es lo mismo, el volumen que debemos disponer de la solución inicial es de 4,4 ml. Y después, para preparar la disolución de cloruro de bario se utiliza la fórmula **\(C_1 \times V_1 = C_2 \times V_2\)**, o también como **m = (c_2 x v_2) / v_1)**, donde c_2 es 1,175% , v_2 es 6mL y v_1 es 100%, por lo tanto siguiendo la fórmula, la masa que se debe pesar de cloruro de bario deshidratado es de 0,0705g. |
+| Configuración de equipos (si procede) | No procede |
+| Características del producto o resultado final | Escala con distintas concentraciones de las disoluciones realizadas creando un gradiente de turbidez. |
 ## 10. Evidencias visuales
 ### [ALUMNADO · RELLENABLE]
 Incluye fotografías propias de la sesión real solo si el profesorado autoriza su captura. No incluyas rostros ni datos personales. No generes imágenes para representar etapas que no hayas realizado.
 ### Imagen 1 — Puesto y reactivos identificados
 **Archivo previsto:** `../assets/P15/reactivos_y_puesto_preparado_01.jpg`
 ![Reactivos cerrados y puesto preparado](../assets/P15/reactivos_y_puesto_preparado_01.jpg)
-- Pie de foto técnico: [Describe los reactivos identificados y el material dispuesto, sin mostrar manipulación no autorizada]
-- Autoría y procedencia: [Propia, autorizada]
+- Pie de foto técnico: Se observa todo el material, instrumental y reactivos necesarios para realizar la actividad propuesta. Se indican detalladamente en el apartado 8.
+- Autoría y procedencia: Compartida con el grupo.
 ### Imagen 2 — Preparación de la disolución de ácido sulfúrico
 **Archivo previsto:** `../assets/P15/disolucion_acido_sulfurico_02.jpg`
 ![Preparación supervisada de la disolución de ácido sulfúrico](../assets/P15/disolucion_acido_sulfurico_02.jpg)
-- Pie de foto técnico: [Describe la etapa realizada y la supervisión recibida]
-- Autoría y procedencia: [Propia, autorizada]
+- Pie de foto técnico: Con la supervisión del profesor Antonio Paredes de la Sal se realizó cuidadosamente la disolución de ácido sulfúrico. Se tiene especial cuidado en las salpicaduras, se realiza la medición con una pipeta de vidrio graduada y siempre con los guantes y la bata de forma adecuada. Tras realizar la disolución, enjuagar la pipeta de vidrio en un vaso de precipitado con agua destilada antes de lavarla.
+- Autoría y procedencia: Compartida con el grupo.
 ### Imagen 3 — Preparación de la disolución de cloruro de bario
 **Archivo previsto:** `../assets/P15/disolucion_cloruro_bario_03.jpg`
 ![Preparación de la disolución de cloruro de bario dihidratado](../assets/P15/disolucion_cloruro_bario_03.jpg)
-- Pie de foto técnico: [Describe la preparación realizada y el material utilizado]
-- Autoría y procedencia: [Propia, autorizada]
+- Pie de foto técnico: Con la balanza y sobre el vidrio de reloj se pesan los 0,0705g de cloruro de bario deshidratado, luego, en un vaso de precipitado donde previamente se han depositado 6 ml de agua destilada se mezcla el cloruro de bario pesado y se disuelve con una varilla agitadora.
+- Autoría y procedencia: Compartido con el grupo.
 ### Imagen 4 — Distribución de las disoluciones en los tubos
 **Archivo previsto:** `../assets/P15/distribucion_en_tubos_04.jpg`
 ![Distribución de volúmenes en los diez tubos](../assets/P15/distribucion_en_tubos_04.jpg)
-- Pie de foto técnico: [Describe la fase y los niveles preparados]
-- Autoría y procedencia: [Propia, autorizada]
+- Pie de foto técnico: En cada tubo se mezclan las disoluciones preparadas anteriormente siguiendo la escala de concentraciones especificada:
+| --- | --- | --- | 
+| 0,5 | 0,05 mL | 9,95 mL | 
+| 1 | 0,1 mL | 9,9 mL |
+| 2 | 0,2 mL | 9,8 mL |
+| 3 | 0,3 mL | 9,7 mL |
+| 4 | 0,4 mL | 9,6 mL |
+| 5 | 0,5 mL | 9,5 mL |
+| 6 | 0,6 mL | 9,4 mL |
+| 7 | 0,7 mL | 9,3 mL |
+| 8 | 0,8 mL | 9,2 mL |
+| 9 | 0,9 mL | 9,1 mL | 
+- Autoría y procedencia: Compartida con el grupo.
 ### Imagen 5 — Serie final de patrones
 **Archivo previsto:** `../assets/P15/serie_final_patrones_mcfarland_05.jpg`
 ![Serie final de diez patrones de turbidez](../assets/P15/serie_final_patrones_mcfarland_05.jpg)
 - Pie de foto técnico: [Describe el orden, la identificación y el gradiente observado]
-- Autoría y procedencia: [Propia, autorizada]
+- Autoría y procedencia: Compartida con el grupo.
 ---
 ## 11. Incidencias y acciones correctoras
 ### [ALUMNADO · RELLENABLE]
 | Incidencia, duda o desviación | Riesgo o efecto posible | Acción adoptada | Comunicación al centro | Impacto en el resultado |
 | --- | --- | --- | --- | --- |
-| [Escribe aquí o “No se registraron incidencias”] | [Escribe aquí] | [Escribe aquí] | [Sí / no / no aplica] | [Escribe aquí] |
+| Se produjo un derrame de la disolución de cloruro de bario | Reacción por el cloruro de bario | Se dispuso a limpiar y desinfectar la zona afectada y se realizó la disolución de nuevo | Sí, al profesor | No impactó al resultado |
 ---
 ## 12. Interpretación técnica
 ### [ALUMNADO · RELLENABLE]
@@ -219,27 +230,39 @@ Redacta una interpretación breve y fundamentada:
 ## 14. Reflexión profesional
 ### [ALUMNADO · RELLENABLE]
 1. **Procedimiento.** ¿Cómo se prepara la serie de patrones de esta práctica y en qué se diferencia de una dilución seriada usada en una técnica de recuento?
-   [Respuesta]
+   La serie de patrones de esta práctica se prepara mediante la mezcla a distintas concentraciones de una disolución de ácido sulfúrico al 1% y de una disolución de cloruro de bario al 1,175%. Esto es diferente de una dilución seriada utilizada en una técnica de recuento porque la escala de McFarland se obtiene mediante la formación de un precipitado de sulfato de bario, que genera diferentes grados de turbidez. En cambio, la dilución seriada consiste en realizar diluciones sucesivas de una muestra para disminuir la concentración de microorganismos y facilitar su recuento.
 2. **Interpretación.** ¿Qué información aporta el gradiente de turbidez y qué información no aporta sobre microorganismos?
-   [Respuesta]
+ La turbidez permite estimar la cantidad total de partículas en suspensión, pero no determina cuántos microorganismos son viables ni cuántos pueden formar colonias, ya que no los diferencia.
 3. **Conclusiones.** ¿Por qué es importante que la lista de materiales, las etiquetas y la tabla coincidan en el número de tubos? Explica cómo comprobaste esa correspondencia antes de preparar la serie.
-   [Respuesta]
-4. **Aprendizaje y transferencia.** Al preparar la disolución de ácido sulfúrico, ¿por qué se añade lentamente el ácido al agua y qué EPI y medidas de control ayudan a prevenir salpicaduras y exposición?
-   [Respuesta]
+   Para evitar errores de identificación, preparación y distribución de las soluciones durante la elaboración de la serie de patrones de McFarland.
+   Esta correspondencia la comprobé contando los tapones para los tubos y colocando los tubos rotulados de menor a mayor concentración para no equivocarme al depositar las distintas concentraciones de los disoluciones.
+5. **Aprendizaje y transferencia.** Al preparar la disolución de ácido sulfúrico, ¿por qué se añade lentamente el ácido al agua y qué EPI y medidas de control ayudan a prevenir salpicaduras y exposición?
+   Se añade lentamente para evitar salpicaduras o controlar la reacción exotérmica que se produce , así como es necesario tener mucho cuidado a la hora de manejar el ácido sulfúrico cubriendo totalmente la piel y la ropa de calle con la bata y las manos con los guantes, llevar calzado cerrado y, si fuera preciso, también gafas de protección y mascarilla para tener menos probabilidad de que las salpicaduras nos afecten, si las hubiera.
+   Las medidas de control par evitar salpicaduras y explosión son: se trabaja con material adecuado, agitación suave y ventilación apropiada, teniendo localizados los equipos de emergencia.
 ---
 ## 15. Trazabilidad y entrega
 ### [ALUMNADO · RELLENABLE]
 | Elemento | Registro |
 | --- | --- |
 | Código de práctica | P15 |
-| Fecha de entrega | [dd/mm/aaaa] |
-| Enlace o ubicación de las evidencias | [Escribe aquí] |
+| Fecha de entrega | 02/12/2026 |
+| Enlace o ubicación de las evidencias | Apartado 10 |
 | Procedimiento aplicado | Procedimiento específico de P15 |
 | Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | [Escribe aquí] |
 | Cloruro de bario dihidratado: identidad, lote y FDS | [Escribe aquí] |
 | Cálculos y fecha de preparación | [Escribe aquí] |
-| Código del lote y niveles preparados | [Escribe aquí] |
-| Incidencias y decisión sobre el producto | [Escribe aquí] |
-| Ruta química de residuos indicada por el centro | [Escribe aquí] |
-| Autoevaluación | [Logrado / en proceso / necesito revisión] |
+| Código del lote y niveles preparados | Niveles preparados: | --- | --- | --- | 
+| 0,5 | 0,05 mL | 9,95 mL | 
+| 1 | 0,1 mL | 9,9 mL |
+| 2 | 0,2 mL | 9,8 mL |
+| 3 | 0,3 mL | 9,7 mL |
+| 4 | 0,4 mL | 9,6 mL |
+| 5 | 0,5 mL | 9,5 mL |
+| 6 | 0,6 mL | 9,4 mL |
+| 7 | 0,7 mL | 9,3 mL |
+| 8 | 0,8 mL | 9,2 mL |
+| 9 | 0,9 mL | 9,1 mL | |
+| Incidencias y decisión sobre el producto | Apartado 11 |
+| Ruta química de residuos indicada por el centro | Apartado 9 |
+| Autoevaluación | Logrado |
 ---
