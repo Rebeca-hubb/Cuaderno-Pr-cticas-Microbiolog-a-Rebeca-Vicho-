@@ -263,6 +263,6 @@ Redacta una interpretación breve y fundamentada:
 | 8 | 0,8 mL | 9,2 mL |
 | 9 | 0,9 mL | 9,1 mL | |
 | Incidencias y decisión sobre el producto | Apartado 11 |
-| Ruta química de residuos indicada por el centro | Apartado 8 |
+| Ruta química de residuos indicada por el centro | [Apartado 8](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P15_Escala_de_McFarland.md#81-verificaci%C3%B3n-previa) |
 | Autoevaluación | Logrado |
 ---
