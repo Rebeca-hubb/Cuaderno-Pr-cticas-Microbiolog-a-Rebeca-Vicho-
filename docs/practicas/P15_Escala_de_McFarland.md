@@ -248,8 +248,8 @@ Redacta una interpretación breve y fundamentada:
 | Fecha de entrega | 02/12/2026 |
 | Enlace o ubicación de las evidencias | [Apartado 10](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P15_Escala_de_McFarland.md#10-evidencias-visuales) |
 | Procedimiento aplicado | Procedimiento específico de P15 |
-| Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | [Escribe aquí] |
-| Cloruro de bario dihidratado: identidad, lote y FDS | [Escribe aquí] |
+| Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | Concentración inicial: 25%; [FDS](https://api.carlroth.com/medias/SDB-4623-ES-ES.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMzE0MTh8YXBwbGljYXRpb24vcGRmfGFHRmhMMmd3WXk4NU1qTXpORFF6TURJNU1ESXlMMU5FUWw4ME5qSXpYMFZUWDBWVExuQmtaZ3w5YjAzMmNkYzg2ZGEyNDkyYTgyNmU4YjNhY2JjMjE5MGYyZmI0NTAyZGI2MDlmYWNhOGE2NGE0YzZlMWJkNDc1); lote: |
+| Cloruro de bario dihidratado: identidad, lote y FDS | [FDS](https://api.carlroth.com/medias/SDB-4453-ES-ES.pdf?context=bWFzdGVyfHNlY3VyaXR5RGF0YXNoZWV0c3wzMzI5MTN8YXBwbGljYXRpb24vcGRmfGFETTNMMmcxT1M4NU1qSTNPVEUzT1RVeE1EQTJMMU5FUWw4ME5EVXpYMFZUWDBWVExuQmtaZ3xhMTc4Y2EwN2QzMmM4NTkyMmMyYjAyMjI0YjIwM2FlMTI0YjkwM2Y4ZDJmMjBhNDc3Y2U3ZmJmMDMwM2I3N2Rl); lote: ; identidad:  |
 | Cálculos y fecha de preparación | [Apartado 9](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P15_Escala_de_McFarland.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Código del lote y niveles preparados | Niveles preparados: | --- | --- | --- | 
 | 0,5 | 0,05 mL | 9,95 mL | 
@@ -262,7 +262,7 @@ Redacta una interpretación breve y fundamentada:
 | 7 | 0,7 mL | 9,3 mL |
 | 8 | 0,8 mL | 9,2 mL |
 | 9 | 0,9 mL | 9,1 mL | |
-| Incidencias y decisión sobre el producto | Apartado 11 |
+| Incidencias y decisión sobre el producto | [Apartado 11](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P15_Escala_de_McFarland.md#11-incidencias-y-acciones-correctoras) |
 | Ruta química de residuos indicada por el centro | [Apartado 8](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P15_Escala_de_McFarland.md#81-verificaci%C3%B3n-previa) |
 | Autoevaluación | Logrado |
 ---
