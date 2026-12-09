@@ -29,7 +29,7 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 | Fecha de preparación | 02/12/2026 |
 | Rol desempeñado | Cálculos |
 | Modalidad | Preparación real en el laboratorio docente |
-| Código del lote docente | [Escribe aquí, sin datos personales] |
+| Código del lote docente | No aplica |
 ---
 ## 2. Resumen
 En esta práctica prepararás en el laboratorio docente diez patrones de turbidez a partir de cloruro de bario dihidratado y ácido sulfúrico diluido, siguiendo la tabla y los pasos indicados. Calcularás y prepararás las dos disoluciones, distribuirás sus volúmenes en diez tubos y registrarás el gradiente obtenido. Es una práctica real de preparación química: no prepararás ni medirás una suspensión bacteriana. La turbidez resultante es una referencia aproximada y no una concentración medida de microorganismos.
@@ -219,7 +219,19 @@ Redacta una interpretación breve y fundamentada:
 2. Indica si las etiquetas y los volúmenes registrados permiten relacionar cada tubo con su nivel.
 3. Explica qué limitaciones tiene describir visualmente la turbidez y por qué no equivale a una concentración bacteriana.
 4. Señala cualquier desviación o incidencia que impida considerar completa la preparación.
-[Escribe aquí]
+P15 micro: ## 12. Interpretación técnica
+### [ALUMNADO · RELLENABLE]
+Redacta una interpretación breve y fundamentada:
+1. Compara el gradiente de turbidez observado con el orden previsto en la tabla.
+2. Indica si las etiquetas y los volúmenes registrados permiten relacionar cada tubo con su nivel.
+3. Explica qué limitaciones tiene describir visualmente la turbidez y por qué no equivale a una concentración bacteriana.
+4. Señala cualquier desviación o incidencia que impida considerar completa la preparación.
+
+1.El gradiente observado sigue el orden creciente previsto en la tabla desde el nivel 0,5 hasta el 9, a medida que aumenta el volumen añadido de cloruro de bario dihidratado al 1,175 % (p/v) (de 0,05 mL a 0,9 mL) y disminuye correlativamente el de ácido sulfúrico al 1% (p/v) (de 9,95 mL a 9,1 mL), manteniendo los 10 mL finales por tubo y generando mayor dispersión óptica por sulfato de bario.
+2. La rotulación de los diez tubos con sus niveles (0,5 y 1–9) y la distribución según la tabla de volúmenes permiten asociar cada tubo a su composición teórica y nivel de turbidez correspondiente.
+3. La apreciación visual de la turbidez es cualitativa/comparativa y depende de factores como la iluminación, el fondo, la homogeneización y la agudeza visual. Además, al tratarse de una suspensión química de sulfato de bario sin microorganismos, no mide células viables, no informa de pureza ni de estado fisiológico y no equivale a una concentración bacteriana medida.
+4. ​No se produjeron incidencias que invaliden la preparación realizada, quedando únicamente la anotación de los datos de etiqueta/FDS del reactivo y la trazabilidad documental completa conforme al criterio del centro.
+
 > **Recordatorio.** En esta práctica no se preparó un inóculo. La serie obtenida no confirma pureza, viabilidad ni número de microorganismos y no debe describirse como una medición bacteriana.
 ---
 ## 13. Conclusión
