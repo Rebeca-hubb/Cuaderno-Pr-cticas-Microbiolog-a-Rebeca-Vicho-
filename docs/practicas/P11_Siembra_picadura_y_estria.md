@@ -249,7 +249,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 ![Siembra en estría sobre la superficie inclinada del tubo A](../assets/P11/estria_en_superficie_inclinada_tubo_a_02.jpg)
 
 **Pie de foto técnico:** Se deposita el inóculo en la parte inferior de la superficie y se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Autoría y procedencia:** Propia
 
 ### Imagen 3 — Siembra en picadura en tubo recto (tubo B)
 
@@ -257,8 +257,8 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ![Siembra por picadura en el medio sólido recto del tubo B](../assets/P11/picadura_en_tubo_recto_b_03.jpg)
 
-**Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intentar seguir la misma trayectoria de entrada, para no romper el agar.
+**Autoría y procedencia:** Propia 
 
 ### Imagen 4 — Siembra en picadura y estría (tubo C)
 
@@ -276,6 +276,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 ![Resultado tras incubación de la siembra en estría del tubo A](../assets/P11/resultado_estria_tubo_a_tras_incubacion_05.jpg)
 
 **Pie de foto técnico:** Se observa el crecimiento en forma de estrías.
+**Autoría y procedencia:** Propia.
 
 ### Imagen 6 — Resultado tras incubación de la siembra en picadura (tubo B)
 
@@ -284,6 +285,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 ![Resultado tras incubación de la siembra por picadura del tubo B](../assets/P11/resultado_picadura_tubo_b_tras_incubacion_06.jpg)
 
 **Pie de foto técnico:** Se observa el crecimiento de la bacteria en el lugar donde se realizo la picadura.
+**Autoría y procedencia:** Propia.
 
 ### Imagen 7 — Resultado tras incubación de la siembra en picadura y estría (tubo C)
 
@@ -292,6 +294,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 ![Resultado tras incubación de la siembra combinada por picadura y estría del tubo C](../assets/P11/resultado_picadura_y_estria_tubo_c_tras_incubacion_07.jpg)
 
 **Pie de foto técnico:** Se observa crecimiento tanto en la picadura como en las estrías que se realizan posteriormente al sacar la picadura.
+**Autoría y procedencia:** Propia.
 
 ---
 
@@ -330,7 +333,7 @@ Para interpretar correctamente los resultados es necesario tener en cuenta el ti
 
 > Valora razonadamente si las tres técnicas y sus resultados permiten cumplir el objetivo. Relaciona la valoración con los registros de A, B y C y con el procedimiento seguido; indica una limitación relevante sin repetir datos ya registrados.
 
-[Escribe aquí]
+Las técnicas de siembra en estría y en picadura sí permiten cumplir el objetivo de la actividad, ya que se realizaron según su procedimiento específico y se obtuvo crecimiento en ambos. Sin embargo, la siembra que combina estría y picadura no logró el objetivo, ya que aunque tras la incubación sí se pudo observar crecimiento, al realizar la siembra ocurrió una incidencia (especificada en el apartado 11)
 
 ---
 
@@ -369,7 +372,7 @@ Porque al retirar el hilo por el mismo canal se evita ensanchar o desviar la pic
 | Procedimiento técnico consultado | [PNT-010. Manipulación aséptica en bacteriología, v1.2](#pnt-010) |
 | Control o referencia utilizada | La práctica se realiza de forma real y supervisada con el cultivo docente previo y la colonia asignada para la sesión; Aplica las indicaciones de seguridad y manipulación aséptica del [PNT-010. Manipulación aséptica en bacteriología](#pnt-010) durante la preparación, apertura y cierre de los tubos y el uso del instrumental; Se deben prevenir la punción accidental, la generación de aerosoles, la rotura del tubo, las contaminaciones y la exposición a material biológico; No se abrirán, manipularán ni reincubarán tubos fuera de las indicaciones del [PNT-010](#pnt-010) y de la supervisión docente; Deposita los residuos en los contenedores indicados para la práctica; no deduzcas la clasificación por la apariencia del material. |
 | Ruta de residuos o cierre de actividad | No aplica |
-| Autoevaluación | En proceso |
+| Autoevaluación | Entregado |
 
 ---
 
