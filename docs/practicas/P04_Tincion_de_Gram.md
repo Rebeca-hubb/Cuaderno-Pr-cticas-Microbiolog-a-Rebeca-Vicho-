@@ -166,10 +166,14 @@ Detén la decoloración, tras el tiempo indicado, añadiendo agua con el frasco 
 | La observación al microscopio en el aumento de 100x con aceite de inmersión no es clara  | Superposición del cubreobjetos para la observación por malentendido en la explicación del profesor responsable | Se propone realizar de nuevo la actividad | Sí, la identificación de bacterias fue complicada debido a lo ocurrido. |
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 Interpreta la morfología, disposición y reacción tintorial observadas. Explica si los controles permiten aceptar la práctica, qué efecto tendría una sobredecoloración o una decoloración insuficiente y por qué el resultado no equivale a una identificación definitiva de especie.
-[Escribe aquí tu interpretación técnica.]
+
+​En la observación microscópica a 40x y 100x con aceite de inmersión se identifican bacterias con morfología de cocos, dispuestas de manera aislada y formando racimos. Todas las células presentan una reacción Gram positiva, ya que conservaron el complejo cristal violeta-Lugol tras la decoloración y se observan de color violeta intenso.
+La preparación es técnicamente válida porque presenta una coloración homogénea, sin precipitados de colorante y con buena definición celular. Si se hubiera producido una sobredecoloración, el alcohol habría extraído el cristal violeta de la pared celular y los bacilos habrían tomado la safranina, apareciendo erróneamente como Gram negativos (rosados) o Gram variables. Por el contrario, una decoloración insuficiente habría impedido decolorar posibles bacterias Gram negativas, generando falsos positivos. Finalmente, esta observación permite clasificar la cepa de forma orientativa como bacilos Gram positivos, pero no equivale a una identificación definitiva de especie, ya que existen múltiples géneros y especies con la misma morfología y reacción tintorial que requieren pruebas bioquímicas posteriores.
+
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 Valora razonadamente en qué medida el procedimiento aplicado y el resultado obtenido permitieron alcanzar el objetivo de realizar una tinción de Gram interpretable. Apoya la valoración en tus evidencias e indica una limitación relevante.
-[Escribe aquí tu conclusión.]
+
+​El procedimiento seguido permitió alcanzar el objetivo de obtener una tinción de Gram nítida e interpretable, como evidencian las capturas microscópicas a 40x y 100x (Imágenes 5 y 6), donde se distingue claramente la morfología de cocos, la agrupación en racimos y la reacción Gram positiva. Como limitación relevante, la tinción de Gram únicamente aporta información morfológica y tintorial orientativa, por lo que no permite confirmar el género o la especie exacta sin realizar cultivos selectivos o pruebas bioquímicas complementarias.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con datos, observaciones o imágenes incluidas en tu cuaderno.
@@ -209,5 +213,5 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Interpretación | [Apartado 12](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P04_Tincion_de_Gram.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones correctoras | [Apartado 11](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P04_Tincion_de_Gram.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos aplicada | Residuos químicos del kit de la tinción de Gram: Residuos químicos; Papel de filtro: Urbanos; Papel absorbente: Urbanos |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregado |
 ---
