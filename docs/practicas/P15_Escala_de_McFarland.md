@@ -128,9 +128,9 @@ Los diez tubos requieren en total 4,55 mL de la disolución de cloruro de bario 
 | Elemento | Registro del alumnado |
 | --- | --- |
 | Objetivo de la actividad | Preparar diez patrones químicos de turbidez de McFarland según la tabla de P15. |
-| Código del lote docente | [Escribe aquí] |
+| Código del lote docente | No procede |
 | Ácido sulfúrico: concentración inicial, base/unidad y densidad cuando corresponda | Concentración inicial del 25%. |
-| Cloruro de bario dihidratado: identidad y lote | [Escribe aquí] |
+| Cloruro de bario dihidratado: identidad y lote | 0002057167 |
 | Fecha de preparación | 02/12/2026 |
 | Profesorado responsable de autorizar la preparación | Antonio Paredes de la Sal |
 | Material biológico utilizado | No se utiliza en esta práctica. |
@@ -203,8 +203,8 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 ### Imagen 5 — Serie final de patrones
 **Archivo previsto:** `../assets/P15/serie_final_patrones_mcfarland_05.jpg`
 ![Serie final de diez patrones de turbidez](../assets/P15/serie_final_patrones_mcfarland_05.jpg)
-- Pie de foto técnico: [Describe el orden, la identificación y el gradiente observado]
-- Autoría y procedencia: Compartida con el grupo.
+- Pie de foto técnico: Se observa la escala de McFarland donde se visualiza el gradiente de concentraciones (trubidez).
+- Autoría y procedencia: Compartida con el grupo; Por falta de tiempo no se ha podido visualizar el resultado final.
 ---
 ## 11. Incidencias y acciones correctoras
 ### [ALUMNADO · RELLENABLE]
@@ -237,7 +237,7 @@ Redacta una interpretación breve y fundamentada:
 ## 13. Conclusión
 ### [ALUMNADO · RELLENABLE]
 > Valora razonadamente si la preparación y el gradiente obtenido cumplen el objetivo de elaborar la escala. Apoya tu conclusión en cómo se siguió el procedimiento y en el resultado observado; no repitas cálculos, volúmenes ni registros ya anotados.
-[Escribe aquí]
+La preparación sí cumple el objetivo de elaborar la escala, ya que se llevó a cabo siguiendo el protocolo especificado y de manera correcta, sin embargo, no se puede asegurar que el gradiente obtenido lo cumple al no haber observado el resultado. 
 ---
 ## 14. Reflexión profesional
 ### [ALUMNADO · RELLENABLE]
