@@ -333,7 +333,7 @@ Para interpretar correctamente los resultados es necesario tener en cuenta el ti
 
 > Valora razonadamente si las tres técnicas y sus resultados permiten cumplir el objetivo. Relaciona la valoración con los registros de A, B y C y con el procedimiento seguido; indica una limitación relevante sin repetir datos ya registrados.
 
-Las técnicas de siembra en estría y en picadura sí permiten cumplir el objetivo de la actividad, ya que se realizaron según su procedimiento específico y se obtuvo crecimiento en ambos. Sin embargo, la siembra que combina estría y picadura no logró el objetivo, ya que aunque tras la incubación sí se pudo observar crecimiento, al realizar la siembra ocurrió una incidencia (especificada en el apartado 11)
+Las técnicas de siembra en estría y en picadura sí permiten cumplir el objetivo de la actividad, ya que se realizaron según su procedimiento específico y se obtuvo crecimiento en ambos. Sin embargo, la siembra que combina estría y picadura no logró el objetivo, ya que aunque tras la incubación sí se pudo observar crecimiento, al realizar la siembra ocurrió una incidencia (especificada en el [apartado 11](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P11_Siembra_picadura_y_estria.md#11-incidencias-y-acciones-correctoras))
 
 ---
 
