@@ -74,7 +74,7 @@ La tinción de Gram comprende colorante primario, mordiente, decoloración, cont
 - **Rol o tarea principal que realizaste:** Realización de todo el proceso de la tinción y la práctica completa.
 - **Modalidad realmente realizada:** Ejecución real con colonia autorizada
 - **Código de cepa y colonia asignada:** Cepa de Staphylococcus, leída el mismo día de la práctica (25/11/26), ya que a las 24h de realizarla no se observó crecimiento.
-- **Kit de Gram utilizado:** [Fabricante o referencia, lote y caducidad disponibles]
+- **Kit de Gram utilizado:** Kit de tinción de Gram del laboratorio (frascos etiquetados para G3: cristal violeta, Lugol, decolorante y safranina).
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 ### 8.1 Verificación previa
 Enumera los materiales y equipos previstos para teñir colonias autorizadas. Incluye por separado los líquidos con reactivos, el material contaminado y el vidrio; clasifica cada residuo según el circuito confirmado por el centro.
