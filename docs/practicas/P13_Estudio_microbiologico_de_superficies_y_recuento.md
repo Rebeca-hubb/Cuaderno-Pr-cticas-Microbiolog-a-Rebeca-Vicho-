@@ -241,7 +241,7 @@ Responde de forma razonada a las cuatro preguntas.
 | Agrupamiento | Individual |
 | Superficies, momento de la toma y número de placas | Superficie de la barandilla de la rampa del instituto, tomado durante la clase de microbiología el día 16 de diciembre de 2026, 1 placa sembrada |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | Apartado 9.1 |
+| Resultado | [Apartado 9.1](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P13_Estudio_microbiologico_de_superficies_y_recuento.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | Apartado 12 |
 | Incidencias y acciones correctoras | Apartado 11 |
 | Ruta de residuos y estado final de las placas | Placas RODAC: biológico/infeccioso |
