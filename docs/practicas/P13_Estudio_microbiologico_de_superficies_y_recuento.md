@@ -182,7 +182,7 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 ![Placas incubándose en la estufa de cultivo](../assets/P13/placas_en_estufa_04.jpg)
 
 - **Pie de foto:** Colocación de las placas en la estufa a 37º C.
-- **Control que demuestra:** ......................
+- **Control que demuestra:** Incubación a 36 ± 2,5 °C con la lectura a las 48 h.
 - **Autoría y origen:** Propia
 
 ### Imagen 5 — Lectura final y recuento de colonias
@@ -190,7 +190,7 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 ![Lectura final y recuento de colonias sobre la cuadrícula](../assets/P13/lectura_final_recuento_05.jpg)
 
 - **Pie de foto:** Placa con colonias crecidas, leída a las 48 horas. Se observaron 30 colonias en la placa RODAC sembrada.
-- **Relación con el resultado principal:** ...................
+- **Relación con el resultado principal:** Según los valores de referencia seguidos (grupo C), se observa que se encuentra por encima de los valores de referencia.
 - **Autoría y origen:** Propia
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
@@ -203,13 +203,15 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 
 ¿Consideras que la superficie estudiada está limpia? Razónalo comparando tu resultado con el valor de referencia del grado que le corresponde. Si muestreaste antes y después de la limpieza, o varias superficies, explica las diferencias encontradas y su posible causa, y qué factores de la toma o de la lectura pueden haber influido en el recuento.
 
-[Escribe aquí tu interpretación técnica.]
+No puedo considerar que la superficie esté limpia, ya que según los valores de referencia seguidos (Grupo C: menos de 25 UFC/placa y menos de 1 UFC/cm2) la placa, tras leerla a las 48 horas, se encuentra por encima de estos valores (30 UFC/placa; 1,2 UFC/cm2).
+Se muestreó antes de la limpieza y al haber recogido una sola muestra no se puede comparar con otras realizadas. 
+Los factores que pueden haber influido en el recuento pueden ser: tomar mal la muestra al no pasar por toda la superficie de la placa, que el medio de cultivo no sea convexo, contar mal las colonias, no marcarlas para ir contando.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento realizado y el resultado obtenido permiten considerar alcanzado el objetivo de cuantificar la contaminación de la superficie y valorar su estado de limpieza? Justifica tu valoración y señala cualquier limitación.
 
-[Escribe aquí tu conclusión.]
+......................................
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -217,7 +219,7 @@ Responde de forma razonada a las cuatro preguntas.
 
 **1. Procedimiento:** ¿Por qué la placa RODAC debe llenarse hasta formar una superficie convexa y por qué se presiona levemente, sin deslizarla, durante la toma?
 
-[Respuesta del alumnado]
+Se debe llenar hasta formar una superficie convexa para poder hacer la toma de muestra de forma correcta y se presiona levemente durante la toma para que se peguen los microorganismos y se obtenga una buena muestra.
 
 **2. Interpretación:** ¿Qué significa la expresión «mesófilos aerobios»? Relaciónala con el medio y la temperatura de incubación utilizados.
 
@@ -240,9 +242,9 @@ Responde de forma razonada a las cuatro preguntas.
 | UD / RA / CE | `UD3 / RA04 / CE04.a, CE04.b, CE04.c, CE04.e, CE04.f` |
 | Agrupamiento | Individual |
 | Superficies, momento de la toma y número de placas | Superficie de la barandilla de la rampa del instituto, tomado durante la clase de microbiología el día 16 de diciembre de 2026, 1 placa sembrada |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Controles | Agar nutritivo preparado y esterilizado según la etiqueta del fabricante y las indicaciones del profesorado, placas RODAC llenas con superficie convexa, sin burbujas e identificadas con grupo, superficie, momento de la toma, fecha y hora, contacto realizado con presión leve, sin deslizar la placa ni romper el agar; incidencias de la toma anotadas, incubación a 36 ± 2,5 °C con la lectura a las 48 h, recuento en UFC/placa, cálculo en UFC/cm² y valor de referencia aplicado registrados para cada placa, placas entregadas como residuo biológico y puesto desinfectado al terminar |
 | Resultado | [Apartado 9.1](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P13_Estudio_microbiologico_de_superficies_y_recuento.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
-| Interpretación | Apartado 12 |
+| Interpretación | [Apartado 12](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P13_Estudio_microbiologico_de_superficies_y_recuento.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones correctoras | [Apartado 11](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P13_Estudio_microbiologico_de_superficies_y_recuento.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos y estado final de las placas | Placas RODAC: biológico/infeccioso |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
