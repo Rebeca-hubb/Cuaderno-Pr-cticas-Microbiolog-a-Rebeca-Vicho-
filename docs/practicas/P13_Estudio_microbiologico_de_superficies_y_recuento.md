@@ -131,7 +131,7 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 | Elemento | Listado del alumnado |
 |---|---|
 | Instrumental | Placa RODAC, papel de filtro, rotulador permanente.|
-| Equipos | autoclavable, estufa |
+| Equipos | Autoclave, estufa |
 
 | Residuo previsto | Tipo |
 |---|---|
@@ -157,8 +157,8 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 
 ![Placas RODAC llenas con superficie convexa](../assets/P13/placas_rodac_superficie_convexa_01.jpg)
 
-- **Pie de foto:** Placas llenas, superficie convexa del agar e identificación: agar nutritivo, 16/12/2026, Barandilla rampa,Rebeca.
-- **Control de calidad que demuestra:** Asepsia con e mechero Bünsen.
+- **Pie de foto:** Placas llenas, superficie convexa del agar e identificación: agar nutritivo, 16/12/2026, Barandilla rampa, Rebeca.
+- **Control de calidad que demuestra:** Asepsia con el mechero Bünsen.
 - **Autoría y origen:** Propia
 
 ### Imagen 2 — Toma de muestra por contacto
@@ -166,38 +166,38 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 ![Toma de muestra por contacto sobre la superficie](../assets/P13/toma_por_contacto_02.jpg)
 
 - **Pie de foto:** Superficie muestreada: barandilla de la rampa del instituto.
-- **Decisión técnica asociada:** poner la placa RODAC sobre la superficie de muestra y rotar
-- **Autoría y origen:** [Propia / compartida con tu pareja o equipo]
+- **Decisión técnica asociada:** Colocar la placa RODAC abierta sobre la superficie de muestra y rotar el medio de cultivo para que se adhiera toda la superficie. Al finalizar la toma de muestra cerrar la placa.
+- **Autoría y origen:** Propia
 
 ### Imagen 3 — Placas cerradas, identificadas y selladas
 
 ![Placas cerradas, identificadas y selladas con Parafilm](../assets/P13/placas_selladas_identificadas_03.jpg)
 
-- **Pie de foto:** [Identificación y sellado de las placas antes de la incubación]
-- **Dato de trazabilidad o seguridad que demuestra:** [Completa]
-- **Autoría y origen:** [Propia / compartida con tu pareja o equipo]
+- **Pie de foto:** Se observa la placa cerrada e identificaba antes de la incubación en estufa.
+- **Dato de trazabilidad o seguridad que demuestra:** Identificar la placa RODAC para saber su procedencia, fecha de recogida y medio de cultivo y comprobar que está bien cerrada para evitar confusiones y contaminación.
+- **Autoría y origen:** Propia
 
 ### Imagen 4 — Placas en la estufa de cultivo
 
 ![Placas incubándose en la estufa de cultivo](../assets/P13/placas_en_estufa_04.jpg)
 
-- **Pie de foto:** [Colocación de las placas en la estufa y temperatura de incubación]
-- **Control que demuestra:** [Completa]
-- **Autoría y origen:** [Propia / compartida con tu pareja o equipo]
+- **Pie de foto:** Colocación de las placas en la estufa a 37º C.
+- **Control que demuestra:** ......................
+- **Autoría y origen:** Propia
 
 ### Imagen 5 — Lectura final y recuento de colonias
 
 ![Lectura final y recuento de colonias sobre la cuadrícula](../assets/P13/lectura_final_recuento_05.jpg)
 
-- **Pie de foto:** [Placa, tiempo de lectura y colonias observadas sobre la cuadrícula]
-- **Relación con el resultado principal:** [Explica cómo la evidencia respalda o limita tu conclusión]
-- **Autoría y origen:** [Propia / compartida con tu pareja o equipo]
+- **Pie de foto:** Placa con colonias crecidas, leída a las 48 horas. Se observaron 30 colonias en la placa RODAC sembrada.
+- **Relación con el resultado principal:** ...................
+- **Autoría y origen:** Propia
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | - | - | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -236,15 +236,15 @@ Responde de forma razonada a las cuatro preguntas.
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P13` |
-| Fecha de toma / lectura | [Completa] |
+| Fecha de toma / lectura | Fecha de toma: 16/12/2026; fecha de lectura: 18/12/2026 |
 | UD / RA / CE | `UD3 / RA04 / CE04.a, CE04.b, CE04.c, CE04.e, CE04.f` |
-| Agrupamiento | [Individual / pareja / equipo; especifica] |
-| Superficies, momento de la toma y número de placas | [Completa] |
+| Agrupamiento | Individual |
+| Superficies, momento de la toma y número de placas | Superficie de la barandilla de la rampa del instituto, tomado durante la clase de microbiología el día 16 de diciembre de 2026, 1 placa sembrada |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
-| Ruta de residuos y estado final de las placas | [Completa] |
+| Resultado | Apartado 9.1 |
+| Interpretación | Apartado 12 |
+| Incidencias y acciones correctoras | Apartado 11 |
+| Ruta de residuos y estado final de las placas | Placas RODAC: biológico/infeccioso |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
 
 ## 16. Fuentes técnicas y documentales
