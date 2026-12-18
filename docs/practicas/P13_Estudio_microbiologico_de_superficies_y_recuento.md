@@ -130,13 +130,12 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | Placa ,  |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | Placa RODAC, papel de filtro, rotulador permanente.|
+| Equipos | autoclavable, estufa |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Placa RODAC con colonias | Biológicos o infecciosos |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -146,9 +145,9 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Para cada placa: colonias contadas (UFC/placa), operación UFC/placa ÷ 25 cm² y resultado en UFC/cm²] |
-| Configuración de equipos (si procede) | [Autoclave: condiciones de esterilización indicadas. Estufa: temperatura de incubación y tiempo de cada lectura] |
-| Características del producto o resultado final | [Para cada placa: superficie y momento de la toma, lectura a las 24 h y, si procede, a las 48 h, aspecto de las colonias, resultado en UFC/placa y UFC/cm², valor de referencia aplicado y si queda por debajo o por encima] |
+| Cálculos (si procede) | Colonias contadas (UFC/placa) = 30 UFC/placa, operación UFC/placa ÷ 25 cm² para obtener UFC/cm²; 30 UFC/placa ÷ 25 cm² = 1,2 UFC/cm² |
+| Configuración de equipos (si procede) | Autoclave: condiciones de esterilización indicadas: 15min a 121°C. Estufa: temperatura de incubación y tiempo de cada lectura: 37°C y lectura a  las 48 horas |
+| Características del producto o resultado final | Se tomó en la barandilla de la rampa del instituto el día 16 de diciembre de 2026 y se hizo una lectura final a las 48 h. Las colonias ienen un aspecto redondeado y brillante, con superficie lisa. El resultado es de 30 UFC/placa, es decir, 1,2 UFC/cm², aplicando el valor de referencia de < 1 UFC/cm² y < 25 UFC/Placa, queda por encima del valor |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -158,16 +157,16 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 
 ![Placas RODAC llenas con superficie convexa](../assets/P13/placas_rodac_superficie_convexa_01.jpg)
 
-- **Pie de foto:** [Qué se observa: placas llenas, superficie convexa del agar e identificación]
-- **Control de calidad que demuestra:** [Completa]
-- **Autoría y origen:** [Propia / compartida con tu pareja o equipo]
+- **Pie de foto:** Placas llenas, superficie convexa del agar e identificación: agar nutritivo, 16/12/2026, Barandilla rampa,Rebeca.
+- **Control de calidad que demuestra:** Asepsia con e mechero Bünsen.
+- **Autoría y origen:** Propia
 
 ### Imagen 2 — Toma de muestra por contacto
 
 ![Toma de muestra por contacto sobre la superficie](../assets/P13/toma_por_contacto_02.jpg)
 
-- **Pie de foto:** [Superficie muestreada y momento de la toma]
-- **Decisión técnica asociada:** [Completa]
+- **Pie de foto:** Superficie muestreada: barandilla de la rampa del instituto.
+- **Decisión técnica asociada:** poner la placa RODAC sobre la superficie de muestra y rotar
 - **Autoría y origen:** [Propia / compartida con tu pareja o equipo]
 
 ### Imagen 3 — Placas cerradas, identificadas y selladas
