@@ -243,7 +243,7 @@ Responde de forma razonada a las cuatro preguntas.
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
 | Resultado | [Apartado 9.1](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P13_Estudio_microbiologico_de_superficies_y_recuento.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | Apartado 12 |
-| Incidencias y acciones correctoras | Apartado 11 |
+| Incidencias y acciones correctoras | [Apartado 11](https://github.com/Rebeca-hubb/Cuaderno-Pr-cticas-Microbiolog-a-Rebeca-Vicho-/blob/main/docs/practicas/P13_Estudio_microbiologico_de_superficies_y_recuento.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos y estado final de las placas | Placas RODAC: biológico/infeccioso |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
 
